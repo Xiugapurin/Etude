@@ -5,7 +5,8 @@ This project is an academic research framework for controllable piano cover gene
 The core of the project is the **Decode** stage, which utilizes a Transformer-based model to generate piano cover based on musical context and user-defined attributes. The **Extract** and **Structuralize** stages are handled by pre-existing models to provide the necessary input for the decoder.
 
 - 🎧 [Demo Page](https://xiugapurin.github.io/Etude/)
-- 📄 [Paper](https://arxiv.org/abs/2509.16522)
+- 📄 [Paper (ICASSP 2026)](https://ieeexplore.ieee.org/abstract/document/11460519)
+- 📄 [Paper (arXiv)](https://arxiv.org/abs/2509.16522)
 
 ---
 
@@ -283,6 +284,31 @@ To disable colored output (useful for log files or CI environments):
 
 ```bash
 NO_COLOR=1 python prepare.py
+```
+
+## Citation
+
+If you use Etude in your research, please cite our paper:
+
+**Plain text**
+
+```text
+T. -Y. Chen and Y. -J. Joung, "Etude: Piano Cover Generation with a Three-Stage Approach — Extract, Structuralize, and Decode," ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2026, pp. 5426-5430, doi: 10.1109/ICASSP55912.2026.11460519. keywords: {Earth Observing System;Artificial satellites;Filtering;Filters;Amplitude shift keying;Protocols;Amplitude modulation;HTTP;Radio access networks;Regional area networks;Automatic Piano Cover Generation;Music Generation;Music Information Retrieval;Automatic Music Transcription}
+```
+
+**BibTeX**
+
+```bibtex
+@INPROCEEDINGS{11460519,
+  author={Chen, Tse-Yang and Joung, Yuh-Jzer},
+  booktitle={ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  title={Etude: Piano Cover Generation with a Three-Stage Approach — Extract, Structuralize, and Decode},
+  year={2026},
+  volume={},
+  number={},
+  pages={5426-5430},
+  keywords={Earth Observing System;Artificial satellites;Filtering;Filters;Amplitude shift keying;Protocols;Amplitude modulation;HTTP;Radio access networks;Regional area networks;Automatic Piano Cover Generation;Music Generation;Music Information Retrieval;Automatic Music Transcription},
+  doi={10.1109/ICASSP55912.2026.11460519}}
 ```
 
 ---
