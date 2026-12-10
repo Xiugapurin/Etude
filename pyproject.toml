@@ -70,7 +70,7 @@ dev = [
 [project.urls]
 Homepage = "https://xiugapurin.github.io/Etude/"
 Repository = "https://github.com/Xiugapurin/Etude"
-Paper = "https://arxiv.org/abs/2509.16522"
+Paper = "https://ieeexplore.ieee.org/abstract/document/11460519"
 
 [project.scripts]
 etude-infer = "infer:main"
